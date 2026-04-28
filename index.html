@@ -11,9 +11,9 @@ header { background:#2c5f2e; color:#fff; padding:13px 22px; display:flex; align-
 header h1 { font-size:1.05rem; font-weight:600; }
 .container { display:flex; min-height:calc(100vh - 48px); }
 .form-panel { width:400px; min-width:360px; background:#fff; padding:15px; overflow-y:auto; border-right:1px solid #ddd; }
-.section-title { font-size:.7rem; font-weight:700; color:#2c5f2e; letter-spacing:1px; margin:15px 0 7px; border-bottom:2px solid #2c5f2e; padding-bottom:3px; }
+.section-title { font-size:.7rem; font-weight:700; color:#2c5f2e; letter-spacing:1px; margin:14px 0 6px; border-bottom:2px solid #2c5f2e; padding-bottom:3px; }
 .section-title:first-child { margin-top:0; }
-label { display:block; font-size:.79rem; color:#555; margin:7px 0 2px; }
+label { display:block; font-size:.79rem; color:#555; margin:6px 0 2px; }
 .hint { font-size:.7rem; color:#888; margin-top:1px; font-style:italic; }
 .req { color:#c0392b; }
 input[type=text], input[type=tel], input[type=number], textarea {
@@ -22,7 +22,6 @@ input[type=text], input[type=tel], input[type=number], textarea {
 }
 input:focus, textarea:focus { outline:none; border-color:#2c5f2e; }
 input:disabled { background:#f0f0f0; color:#888; }
-textarea { resize:vertical; min-height:48px; }
 .radio-group, .checkbox-group { display:flex; flex-wrap:wrap; gap:4px 10px; margin-top:4px; }
 .radio-group label, .checkbox-group label { display:flex; align-items:center; gap:3px; font-size:.81rem; color:#333; margin:0; cursor:pointer; }
 input[type=radio], input[type=checkbox] { width:auto; }
@@ -33,8 +32,6 @@ input[type=radio], input[type=checkbox] { width:auto; }
 .app-header { display:flex; justify-content:space-between; align-items:center; margin-bottom:4px; }
 .app-title { font-size:.75rem; font-weight:700; color:#2c5f2e; }
 .app-header button { padding:2px 7px; border:1px solid #ccc; border-radius:3px; cursor:pointer; background:#fff; font-size:.8rem; }
-.app-2col { display:grid; grid-template-columns:1fr 1fr; gap:5px; margin-top:3px; }
-.app-2col label { font-size:.73rem; }
 /* 發明人 2欄 */
 .inventor-grid { display:grid; grid-template-columns:1fr 1fr; gap:5px; }
 .inventor-item { background:#f8f8f8; border:1px solid #ddd; border-radius:4px; padding:7px; }
@@ -57,7 +54,7 @@ input[type=radio], input[type=checkbox] { width:auto; }
 .add-btn { margin-top:4px; padding:3px 10px; font-size:.76rem; cursor:pointer; border:1px solid #aaa; border-radius:3px; background:#f8f8f8; font-family:inherit; }
 .date-row { display:flex; gap:5px; }
 .date-row > div { flex:1; }
-.btn-generate { width:100%; margin-top:16px; padding:10px; background:#2c5f2e; color:#fff; border:none; border-radius:4px; font-size:.9rem; font-family:inherit; cursor:pointer; font-weight:600; }
+.btn-generate { width:100%; margin-top:14px; padding:9px; background:#2c5f2e; color:#fff; border:none; border-radius:4px; font-size:.9rem; font-family:inherit; cursor:pointer; font-weight:600; }
 .btn-generate:hover { background:#3d8040; }
 .toggle-label { display:flex; align-items:center; gap:6px; font-size:.82rem; color:#2c5f2e; font-weight:600; cursor:pointer; margin:10px 0 5px; }
 .sub-block { background:#f8f8f8; border:1px solid #e0e0e0; border-radius:4px; padding:10px; margin-top:4px; }
@@ -73,45 +70,42 @@ input[type=radio], input[type=checkbox] { width:auto; }
 .fill { font-weight:bold; }
 .hidden { display:none; }
 /* 委任書 */
-.poa { padding:20mm 22mm; font-size:12pt; line-height:2; }
-.poa-title { text-align:center; font-size:20pt; font-weight:bold; letter-spacing:8px; margin-bottom:18pt; }
-.poa-body { text-indent:2em; text-align:justify; margin-bottom:16pt; }
+.poa { padding:16mm 20mm; font-size:12pt; line-height:1.8; }
+.poa-title { text-align:center; font-size:19pt; font-weight:bold; letter-spacing:8px; margin-bottom:14pt; }
+.poa-body { text-indent:2em; text-align:justify; margin-bottom:12pt; }
 .poa-table { width:100%; border-collapse:collapse; }
-.poa-table td { padding:3pt 4pt; vertical-align:top; }
-.poa-table .lbl { white-space:nowrap; width:90pt; letter-spacing:3px; }
-.poa-date { margin-top:20pt; text-align:center; letter-spacing:6px; }
-/* 契約書 */
-.ct { padding:12mm 14mm; font-size:10.5pt; line-height:1.7; }
-.ct-title { text-align:center; font-size:14pt; font-weight:bold; margin-bottom:7pt; }
-.ct-intro { margin-bottom:6pt; }
-.ct-art { margin-bottom:5pt; }
+.poa-table td { padding:2.5pt 4pt; vertical-align:top; }
+.poa-table .lbl { white-space:nowrap; width:88pt; letter-spacing:3px; }
+.poa-date { margin-top:16pt; text-align:center; letter-spacing:6px; }
+/* 契約書 — 緊湊版 */
+.ct { padding:10mm 13mm; font-size:10pt; line-height:1.5; }
+.ct-title { text-align:center; font-size:13pt; font-weight:bold; margin-bottom:5pt; }
+.ct-intro { margin-bottom:4pt; }
+.ct-art { margin-bottom:3.5pt; }
 .ct-art-title { font-weight:bold; }
 .ct-num-item { display:flex; padding-left:2em; }
 .ct-num { flex:none; width:2em; }
 .ct-num-content { flex:1; overflow-wrap:break-word; word-break:break-all; min-width:0; }
-.ct-num-content > div { margin-bottom:1pt; }
-.ct-item { padding-left:2em; overflow-wrap:break-word; word-break:break-all; margin-bottom:2pt; }
-.ct-fee-table { width:100%; border-collapse:collapse; margin:3pt 0; font-size:9.5pt; }
-.ct-fee-table th, .ct-fee-table td { border:1px solid #333; padding:2.5pt 4pt; text-align:center; }
+.ct-num-content > div { margin-bottom:0.5pt; }
+.ct-item { padding-left:2em; overflow-wrap:break-word; word-break:break-all; margin-bottom:1.5pt; }
+.ct-fee-table { width:100%; border-collapse:collapse; margin:2pt 0; font-size:8.5pt; }
+.ct-fee-table th, .ct-fee-table td { border:1px solid #333; padding:2pt 3pt; text-align:center; }
 .ct-fee-table th { font-weight:bold; }
-.sign-area { margin-top:10pt; }
-.sign-cols { display:grid; grid-template-columns:1fr 1fr; gap:2pt 14pt; font-size:10pt; }
-.sign-row { padding:1.5pt 0; }
-.ct-date { margin-top:9pt; text-align:center; letter-spacing:5px; }
+.sign-area { margin-top:6pt; }
+.sign-cols { display:grid; grid-template-columns:1fr 1fr; gap:1.5pt 12pt; font-size:9.5pt; }
+.sign-row { padding:1pt 0; }
+.ct-date { margin-top:6pt; text-align:center; letter-spacing:5px; }
 @media print {
   body, .preview-panel { background:#fff; }
   header, .form-panel, .tab-bar { display:none !important; }
   .preview-panel { padding:0; }
   .doc-wrap { box-shadow:none; margin:0; width:100%; min-height:0; }
-  .ct { padding:5mm 10mm; line-height:1.35; }
-  .ct-title { margin-bottom:4pt; }
-  .ct-intro { margin-bottom:2pt; }
-  .ct-art { margin-bottom:2pt; }
-  .sign-area { margin-top:3pt; }
-  .sign-cols { gap:0.5pt 10pt; }
+  .ct { padding:5mm 9mm; }
+  .sign-area { margin-top:2pt; }
+  .sign-cols { gap:0.5pt 8pt; }
   .sign-row { padding:0; }
-  .ct-date { margin-top:3pt; }
-  @page { margin:0.8cm; size:A4; }
+  .ct-date { margin-top:2pt; }
+  @page { margin:0.7cm; size:A4; }
 }
 </style>
 </head>
@@ -134,17 +128,17 @@ input[type=radio], input[type=checkbox] { width:auto; }
       <label>姓名 / 公司名稱 <span class="req">＊</span></label>
       <input type="text" class="app-name" placeholder="例：王大明 / 某某有限公司">
       <label class="sync-label">
-        <input type="checkbox" class="app-individual" onchange="toggleIndividual(this)"> 個人申請（不顯示代表人）
+        <input type="checkbox" class="app-individual" onchange="toggleIndividual(this)"> 個人申請
       </label>
       <div class="app-corp-block">
-        <div class="app-2col">
-          <div><label>代表人</label><input type="text" class="app-rep" placeholder="選填"></div>
-          <div><label>統一編號</label><input type="text" class="app-id" placeholder="選填"></div>
-        </div>
+        <label>代表人 <span class="req">＊</span></label>
+        <input type="text" class="app-rep" placeholder="必填">
       </div>
+      <label class="app-id-label">統一編號 <span class="req">＊</span></label>
+      <input type="text" class="app-id" placeholder="必填">
       <label>申請地址 <span class="req">＊</span></label>
       <div class="hint">請填營業登記或身分證上的地址</div>
-      <input type="text" class="app-addr" placeholder="例：高雄市左營區…" oninput="onFirstAddrInput(this)">
+      <input type="text" class="app-addr" oninput="onFirstAddrInput(this)" placeholder="例：高雄市左營區…">
     </div>
   </div>
   <button class="add-btn" onclick="addApplicant()">＋ 新增申請人</button>
@@ -162,7 +156,7 @@ input[type=radio], input[type=checkbox] { width:auto; }
   <label>傳真</label>
   <input type="tel" id="fax" placeholder="選填">
 
-  <!-- 發明人資料 -->
+  <!-- 發明人 -->
   <div class="section-title">發明人資料（可多筆）</div>
   <div class="inventor-grid" id="inventorList">
     <div class="inventor-item">
@@ -185,7 +179,7 @@ input[type=radio], input[type=checkbox] { width:auto; }
     <label><input type="checkbox" name="patentType" value="新型" checked> 新型</label>
     <label><input type="checkbox" name="patentType" value="設計"> 設計</label>
   </div>
-  <label style="margin-top:8px">案件性質（可複選）</label>
+  <label style="margin-top:7px">案件性質（可複選）</label>
   <div class="checkbox-group">
     <label><input type="checkbox" name="caseType" value="申請"> 申請</label>
     <label><input type="checkbox" name="caseType" value="領證"> 領證</label>
@@ -222,6 +216,10 @@ input[type=radio], input[type=checkbox] { width:auto; }
   <div class="fee-2col" style="margin-top:4px">
     <div><label>申請費（元）</label><input type="number" id="twApp" value="0" min="0" oninput="calcFees()"></div>
     <div><label>實審費（元）</label><input type="number" id="twExam" value="0" min="0" oninput="calcFees()"></div>
+  </div>
+  <div class="fee-2col" style="margin-top:4px">
+    <div><label>其他項目名稱</label><input type="text" id="twExtraLabel" placeholder="例：提早公開費"></div>
+    <div><label>其他金額（元）</label><input type="number" id="twExtraAmt" value="0" min="0" oninput="calcFees()"></div>
   </div>
   <div style="display:flex;align-items:center;gap:8px;margin:5px 0">
     <span style="font-size:.79rem;color:#555;white-space:nowrap">台灣小計：</span>
@@ -263,7 +261,7 @@ input[type=radio], input[type=checkbox] { width:auto; }
     <button class="print-btn" onclick="window.print()">列印 / 存 PDF</button>
   </div>
 
-  <!-- 委任書 (A4) -->
+  <!-- 委任書 -->
   <div id="tab-poa" class="doc-wrap">
     <div class="poa">
       <div class="poa-title">委　任　書</div>
@@ -271,7 +269,7 @@ input[type=radio], input[type=checkbox] { width:auto; }
       <table class="poa-table">
         <tbody id="poa-app-rows"></tbody>
         <tbody>
-          <tr><td colspan="2" style="height:10pt"></td></tr>
+          <tr><td colspan="2" style="height:8pt"></td></tr>
           <tr><td class="lbl">受　任　人：</td><td><strong>孟欣達</strong></td></tr>
           <tr><td class="lbl">證　書　號：</td><td>108臺檢證字第15253號</td></tr>
           <tr><td class="lbl">地　　　址：</td><td>高雄市左營區子華路116號2樓之3</td></tr>
@@ -282,7 +280,7 @@ input[type=radio], input[type=checkbox] { width:auto; }
     </div>
   </div>
 
-  <!-- 契約書 (A4) -->
+  <!-- 契約書 -->
   <div id="tab-contract" class="doc-wrap hidden">
     <div class="ct">
       <div class="ct-title">專利案件委辦契約書</div>
@@ -323,7 +321,7 @@ input[type=radio], input[type=checkbox] { width:auto; }
           <div class="ct-num-content">
             <div>乙方受委辦前條程序之費用（包括國外代理人費用），約定如下：</div>
             <table class="ct-fee-table" id="c-feeTable">
-              <tr><th>國別</th><th>申請種類</th><th>申請費</th><th>實審費</th><th>合計</th></tr>
+              <tr><th>國別</th><th>申請種類</th><th>申請費</th><th>實審費</th><th>其他費用</th><th>合計</th></tr>
             </table>
           </div>
         </div>
@@ -386,18 +384,26 @@ function sf(id,val){ const el=g(id); if(el) el.textContent=(val||''); }
 
 // ── 申請人 ──
 let appCount=1;
+
 function toggleIndividual(cb){
-  cb.closest('.applicant-item').querySelector('.app-corp-block').style.display=cb.checked?'none':'';
+  const item=cb.closest('.applicant-item');
+  const isInd=cb.checked;
+  item.querySelector('.app-corp-block').style.display=isInd?'none':'';
+  const lbl=item.querySelector('.app-id-label');
+  lbl.innerHTML=isInd?'身分證號碼 <span class="req">＊</span>':'統一編號 <span class="req">＊</span>';
 }
+
 function onFirstAddrInput(inp){
   const first=g('applicantList').querySelector('.app-addr');
   if(inp===first && g('contactSame').checked) g('contactAddr').value=inp.value;
 }
+
 function syncContact(){
   const same=g('contactSame').checked;
   g('contactAddr').disabled=same;
   if(same){ const a=g('applicantList').querySelector('.app-addr'); if(a) g('contactAddr').value=a.value; }
 }
+
 function addApplicant(){
   appCount++;
   const d=document.createElement('div');
@@ -405,18 +411,19 @@ function addApplicant(){
   d.innerHTML=`<div class="app-header"><span class="app-title">申請人 ${appCount}</span><button onclick="removeApplicant(this)">✕</button></div>
     <label>姓名 / 公司名稱 <span class="req">＊</span></label>
     <input type="text" class="app-name" placeholder="例：王大明 / 某某有限公司">
-    <label class="sync-label"><input type="checkbox" class="app-individual" onchange="toggleIndividual(this)"> 個人申請（不顯示代表人）</label>
+    <label class="sync-label"><input type="checkbox" class="app-individual" onchange="toggleIndividual(this)"> 個人申請</label>
     <div class="app-corp-block">
-      <div class="app-2col">
-        <div><label>代表人</label><input type="text" class="app-rep" placeholder="選填"></div>
-        <div><label>統一編號</label><input type="text" class="app-id" placeholder="選填"></div>
-      </div>
+      <label>代表人 <span class="req">＊</span></label>
+      <input type="text" class="app-rep" placeholder="必填">
     </div>
+    <label class="app-id-label">統一編號 <span class="req">＊</span></label>
+    <input type="text" class="app-id" placeholder="必填">
     <label>申請地址 <span class="req">＊</span></label>
     <div class="hint">請填營業登記或身分證上的地址</div>
     <input type="text" class="app-addr" placeholder="例：高雄市左營區…">`;
   g('applicantList').appendChild(d);
 }
+
 function removeApplicant(btn){
   if(g('applicantList').querySelectorAll('.applicant-item').length>1){
     btn.closest('.applicant-item').remove();
@@ -430,8 +437,7 @@ function removeApplicant(btn){
 let invCount=1;
 function addInventor(){
   invCount++;
-  const d=document.createElement('div');
-  d.className='inventor-item';
+  const d=document.createElement('div'); d.className='inventor-item';
   d.innerHTML=`<div class="inv-header"><span class="inv-title">發明人 ${invCount}</span><button onclick="removeInventor(this)">✕</button></div>
     <label>姓名 <span class="req">＊</span></label><input type="text" class="inv-name" placeholder="發明人姓名">
     <label>身分證號碼</label><input type="text" class="inv-id" placeholder="選填">`;
@@ -455,7 +461,7 @@ function getHandler(){ const v=document.querySelector('input[name=handlerOpt]:ch
 function toCN(n){
   n=Math.floor(parseInt(n)); if(!n||n<=0) return '';
   const d=['零','壹','貳','參','肆','伍','陸','柒','捌','玖'];
-  function four(x){ if(!x) return ''; const u=['仟','佰','拾','']; const ds=[Math.floor(x/1000)%10,Math.floor(x/100)%10,Math.floor(x/10)%10,x%10]; let r=''; for(let i=0;i<4;i++){ if(ds[i]===0){if(r&&!r.endsWith('零')&&ds.slice(i+1).some(v=>v>0))r+='零';}else r+=d[ds[i]]+u[i];} return r; }
+  function four(x){ if(!x) return ''; const u=['仟','佰','拾','']; const ds=[Math.floor(x/1000)%10,Math.floor(x/100)%10,Math.floor(x/10)%10,x%10]; let r=''; for(let i=0;i<4;i++){if(ds[i]===0){if(r&&!r.endsWith('零')&&ds.slice(i+1).some(v=>v>0))r+='零';}else r+=d[ds[i]]+u[i];} return r; }
   let r='',t=n;
   if(t>=100000000){r+=four(Math.floor(t/100000000))+'億';t%=100000000;if(t>0&&t<10000000)r+='零';}
   if(t>=10000){r+=four(Math.floor(t/10000))+'萬';t%=10000;if(t>0&&t<1000)r+='零';}
@@ -467,13 +473,15 @@ function updateFeeHint(){ const v=g('feeAmount').value; g('feeHint').textContent
 function calcFees(){
   const twApp=parseInt(g('twApp').value)||0;
   const twExam=parseInt(g('twExam').value)||0;
-  const twTotal=twApp+twExam;
+  const twExtra=parseInt(g('twExtraAmt').value)||0;
+  const twTotal=twApp+twExam+twExtra;
   g('twTotal').textContent=twTotal.toLocaleString();
   let grand=twTotal;
   document.querySelectorAll('#foreignBlock .foreign-item').forEach(item=>{
     const fa=parseInt(item.querySelector('.f-app').value)||0;
     const fe=parseInt(item.querySelector('.f-exam').value)||0;
-    const ft=fa+fe;
+    const fx=parseInt(item.querySelector('.f-extra-amt').value)||0;
+    const ft=fa+fe+fx;
     item.querySelector('.f-sub').textContent=ft.toLocaleString();
     grand+=ft;
   });
@@ -482,10 +490,8 @@ function calcFees(){
 }
 
 function addForeignFee(){
-  const w=document.createElement('div');
-  w.className='foreign-item';
-  w.innerHTML=`
-    <div class="foreign-top">
+  const w=document.createElement('div'); w.className='foreign-item';
+  w.innerHTML=`<div class="foreign-top">
       <input type="text" class="f-country" placeholder="國家名稱">
       <button onclick="this.closest('.foreign-item').remove();calcFees()">✕</button>
     </div>
@@ -498,6 +504,10 @@ function addForeignFee(){
     <div class="foreign-fees">
       <div><label>申請費（元）</label><input type="number" class="f-app" value="0" min="0" oninput="calcFees()"></div>
       <div><label>實審費（元）</label><input type="number" class="f-exam" value="0" min="0" oninput="calcFees()"></div>
+    </div>
+    <div class="foreign-fees">
+      <div><label>其他項目名稱</label><input type="text" class="f-extra-label" placeholder="選填"></div>
+      <div><label>其他金額（元）</label><input type="number" class="f-extra-amt" value="0" min="0" oninput="calcFees()"></div>
     </div>
     <div style="display:flex;align-items:center;gap:6px">
       <span style="font-size:.73rem;color:#555">小計：</span>
@@ -512,15 +522,22 @@ function buildFeeTable(){
   while(t.rows.length>1) t.deleteRow(1);
   const twTypes=[...document.querySelectorAll('input[name=patentType]:checked')].map(c=>c.value);
   const twApp=parseInt(g('twApp').value)||0, twExam=parseInt(g('twExam').value)||0;
+  const twExLbl=g('twExtraLabel').value, twExAmt=parseInt(g('twExtraAmt').value)||0;
+  const twTotal=twApp+twExam+twExAmt;
+  const twExCell=twExLbl?(twExLbl+(twExAmt?'：'+twExAmt.toLocaleString()+' 元':'')):(twExAmt?twExAmt.toLocaleString()+' 元':'—');
   const r0=t.insertRow(-1);
-  r0.innerHTML=`<td>台灣</td><td>${twTypes.join('、')||'—'}</td><td>${twApp?twApp.toLocaleString()+' 元':'—'}</td><td>${twExam?twExam.toLocaleString()+' 元':'—'}</td><td class="fill">${(twApp+twExam).toLocaleString()} 元</td>`;
+  r0.innerHTML=`<td>台灣</td><td>${twTypes.join('、')||'—'}</td><td>${twApp?twApp.toLocaleString()+' 元':'—'}</td><td>${twExam?twExam.toLocaleString()+' 元':'—'}</td><td>${twExCell}</td><td class="fill">${twTotal.toLocaleString()} 元</td>`;
   document.querySelectorAll('#foreignBlock .foreign-item').forEach(item=>{
     const country=item.querySelector('.f-country').value||'—';
     const types=[...item.querySelectorAll('.f-type:checked')].map(c=>c.value);
     const fa=parseInt(item.querySelector('.f-app').value)||0;
     const fe=parseInt(item.querySelector('.f-exam').value)||0;
+    const fxLbl=item.querySelector('.f-extra-label').value;
+    const fxAmt=parseInt(item.querySelector('.f-extra-amt').value)||0;
+    const ft=fa+fe+fxAmt;
+    const fxCell=fxLbl?(fxLbl+(fxAmt?'：'+fxAmt.toLocaleString()+' 元':'')):(fxAmt?fxAmt.toLocaleString()+' 元':'—');
     const r=t.insertRow(-1);
-    r.innerHTML=`<td>${country}</td><td>${types.join('、')||'—'}</td><td>${fa?fa.toLocaleString()+' 元':'—'}</td><td>${fe?fe.toLocaleString()+' 元':'—'}</td><td class="fill">${(fa+fe).toLocaleString()} 元</td>`;
+    r.innerHTML=`<td>${country}</td><td>${types.join('、')||'—'}</td><td>${fa?fa.toLocaleString()+' 元':'—'}</td><td>${fe?fe.toLocaleString()+' 元':'—'}</td><td>${fxCell}</td><td class="fill">${ft.toLocaleString()} 元</td>`;
   });
 }
 
@@ -537,30 +554,38 @@ function generate(){
   const cContact=g('contactAddr').value||first.addr;
   const yr=g('year').value||'　　　', mo=g('month').value||'　', dy=g('day').value||'　';
 
-  // ── 委任書 ──
+  // 委任書：每位申請人顯示各自地址
   let poaHtml='';
   apps.forEach(a=>{
     poaHtml+=`<tr><td class="lbl">委　任　人：</td><td><span class="fill">${a.name}</span>（簽章）</td></tr>`;
     if(!a.isInd && a.rep) poaHtml+=`<tr><td class="lbl">代　表　人：</td><td><span class="fill">${a.rep}</span>（簽章）</td></tr>`;
+    poaHtml+=`<tr><td class="lbl">地　　　址：</td><td><span class="fill">${a.addr}</span></td></tr>`;
   });
-  poaHtml+=`<tr><td class="lbl">地　　　址：</td><td><span class="fill">${first.addr}</span></td></tr>`;
   g('poa-app-rows').innerHTML=poaHtml;
   sf('p-year',yr); sf('p-month',mo); sf('p-day',dy);
 
-  // ── 契約書 ──
+  // 契約書
   sf('c-patentName', g('patentName').value||'＿＿＿＿＿＿');
 
-  // 發明人：每位一行，發明人：XXX　身分證號碼：XXX
+  // 發明人：每行兩位
   const invs=[...g('inventorList').querySelectorAll('.inventor-item')].map(el=>({
     name: el.querySelector('.inv-name').value.trim(),
     id:   el.querySelector('.inv-id').value.trim()
   })).filter(v=>v.name);
   let invHtml='';
-  if(!invs.length){ invHtml='<div>發明人：<span class="fill">＿＿＿＿</span>　身分證號碼：</div>'; }
-  else { invs.forEach(v=>{ invHtml+=`<div>發明人：<span class="fill">${v.name}</span>　身分證號碼：<span class="fill">${v.id}</span></div>`; }); }
+  if(!invs.length){
+    invHtml='<div>發明人：<span class="fill">＿＿＿＿</span>　身分證號碼：</div>';
+  } else {
+    for(let i=0;i<invs.length;i+=2){
+      const a=invs[i], b=invs[i+1];
+      let row=`發明人：<span class="fill">${a.name}</span>　身分證號碼：<span class="fill">${a.id}</span>`;
+      if(b) row+=`　　發明人：<span class="fill">${b.name}</span>　身分證號碼：<span class="fill">${b.id}</span>`;
+      invHtml+=`<div>${row}</div>`;
+    }
+  }
   g('c-inventors').innerHTML=invHtml;
 
-  // 申請人：name+rep+id 同行，申請地址下一行
+  // 申請人：name+rep+id同行，申請地址對齊（無縮排）
   let appHtml='';
   apps.forEach(a=>{
     let line=`申請人：<span class="fill">${a.name}</span>`;
@@ -570,7 +595,7 @@ function generate(){
     } else {
       if(a.id)  line+=`　身分證字號：<span class="fill">${a.id}</span>`;
     }
-    appHtml+=`<div>${line}</div><div style="padding-left:4.5em">申請地址：<span class="fill">${a.addr}</span></div>`;
+    appHtml+=`<div>${line}</div><div>申請地址：<span class="fill">${a.addr}</span></div>`;
   });
   g('c-applicants').innerHTML=appHtml;
 
@@ -583,9 +608,8 @@ function generate(){
   const ctypes=[...document.querySelectorAll('input[name=caseType]:checked')].map(c=>c.value==='其他'&&otherVal?`其他（${otherVal}）`:c.value);
   sf('c-caseTypes', ctypes.join('、')||'＿＿＿＿');
 
-  // 指定聯絡人（req 8：name+電話同行，地址獨行對齊）
-  const cpSame=g('contactPersonSame').checked;
-  if(cpSame){
+  // 指定聯絡人
+  if(g('contactPersonSame').checked){
     g('c-contactPerson').innerHTML='<div>指定聯絡人及地址：■同申請人</div>';
   } else {
     const cpN=g('contactPersonName').value||'＿＿＿＿';
@@ -599,12 +623,12 @@ function generate(){
   sf('c-feeText', feeAmt?toCN(feeAmt):'＿＿＿＿＿＿＿＿');
   sf('c-backFee', g('backFee').value||'無');
 
-  // 甲方簽名
+  // 甲方簽名（第一申請人）
   sf('c-name', first.name);
   const showRep=!first.isInd && first.rep;
   if(g('c-rep-row')) g('c-rep-row').style.display=showRep?'':'none';
   sf('c-rep', showRep?first.rep:'');
-  const showId=first.id;
+  const showId=!!first.id;
   if(g('c-id-row')) g('c-id-row').style.display=showId?'':'none';
   sf('c-id', first.id);
   sf('c-handler', getHandler());
