@@ -382,6 +382,32 @@ function sf(id,val){ const el=g(id); if(el) el.textContent=(val||''); }
   g('day').value=n.getDate();
 })();
 
+// ── URL 參數自動填入（從 IPOS 橋接工具帶入）──
+(function loadFromUrl(){
+  const p=new URLSearchParams(location.search);
+  if(!p.has('ipos_name')) return;
+  const item=document.querySelector('.applicant-item');
+  if(!item) return;
+  const isInd=p.get('ipos_ind')==='true';
+  const nameFld=item.querySelector('.app-name');
+  const indFld=item.querySelector('.app-individual');
+  const repFld=item.querySelector('.app-rep');
+  const idFld=item.querySelector('.app-id');
+  const addrFld=item.querySelector('.app-addr');
+  if(nameFld) nameFld.value=p.get('ipos_name')||'';
+  if(indFld){ indFld.checked=isInd; indFld.dispatchEvent(new Event('change')); }
+  if(repFld) repFld.value=p.get('ipos_rep')||'';
+  if(idFld) idFld.value=p.get('ipos_id')||'';
+  if(addrFld){ addrFld.value=p.get('ipos_addr')||''; }
+  if(p.get('ipos_mobile')) document.getElementById('mobile').value=p.get('ipos_mobile');
+  if(p.get('ipos_phone')) document.getElementById('phone').value=p.get('ipos_phone');
+  // 發明人
+  const invName=document.querySelector('.inv-name');
+  const invId=document.querySelector('.inv-id');
+  if(invName && p.get('ipos_inv_name')) invName.value=p.get('ipos_inv_name');
+  if(invId && p.get('ipos_inv_id')) invId.value=p.get('ipos_inv_id');
+})();
+
 // ── 申請人 ──
 let appCount=1;
 
